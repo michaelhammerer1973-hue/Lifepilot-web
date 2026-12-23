@@ -691,7 +691,6 @@ export default function DashboardScreen() {
                   ref={globeEl}
                   width={typeof window !== 'undefined' ? Math.min(Math.round(window.innerWidth < 768 ? window.innerWidth * 0.90 : window.innerWidth * 0.66), 650) : 600}
                   height={typeof window !== 'undefined' ? Math.min(Math.round(window.innerWidth < 768 ? window.innerWidth * 0.90 : window.innerWidth * 0.66), 650) : 600}
-                  backgroundColor="#000000"
                   showAtmosphere={true}
                   showGraticules={false}
                   polygonsData={countriesData.features}
