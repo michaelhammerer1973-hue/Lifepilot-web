@@ -680,7 +680,7 @@ export default function DashboardScreen() {
             left: '16px',
             right: '16px',
             top: '60px',
-            paddingTop: '80px',
+            paddingTop: '130px',
             display: 'flex',
             justifyContent: 'center',
             alignItems: 'center'
