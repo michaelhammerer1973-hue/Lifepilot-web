@@ -676,19 +676,17 @@ export default function DashboardScreen() {
           </button>
 
           <div style={{
-            height: '650px',
             position: 'absolute',
             left: '16px',
             right: '16px',
             top: '60px',
+            paddingTop: '80px',
             display: 'flex',
             justifyContent: 'center',
-            alignItems: 'center',
-            overflow: 'hidden',
-            backgroundColor: '#000000'
+            alignItems: 'center'
           }}>
             {countriesData && countriesData.features && countriesData.features.length > 0 ? (
-              <div style={{ height: '100%', position: 'relative', zIndex: '1' }}>
+              <div style={{ position: 'relative', zIndex: '1' }}>
                 <Globe
                   ref={globeEl}
                   width={typeof window !== 'undefined' ? Math.min(Math.round(window.innerWidth < 768 ? window.innerWidth * 0.90 : window.innerWidth * 0.66), 650) : 600}
