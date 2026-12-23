@@ -393,7 +393,12 @@ export default function DashboardScreen() {
           >
             <div style={{ fontSize: '28px', fontWeight: 'bold', letterSpacing: '1px' }}>
               <span style={{ color: '#0B4F6C' }}>Life</span>
-              <span style={{ color: '#C79A2B' }}>Pilot</span>
+              <span style={{ color: '#0B4F6C' }}>P</span>
+              <span style={{ color: '#0B4F6C', position: 'relative', display: 'inline-block' }}>
+                ı
+                <span style={{ position: 'absolute', left: '50%', top: '-0.12em', transform: 'translateX(-50%)', width: '0.34em', height: '0.34em', borderRadius: '50%', backgroundColor: '#B17B23' }} />
+              </span>
+              <span style={{ color: '#0B4F6C' }}>lot</span>
             </div>
           </div>
 
@@ -686,8 +691,8 @@ export default function DashboardScreen() {
               <div style={{ height: '100%', position: 'relative', zIndex: '1' }}>
                 <Globe
                   ref={globeEl}
-                  width={typeof window !== 'undefined' ? Math.round(window.innerWidth < 768 ? window.innerWidth * 0.90 : window.innerWidth * 0.66) : 600}
-                  height={650}
+                  width={typeof window !== 'undefined' ? Math.min(Math.round(window.innerWidth < 768 ? window.innerWidth * 0.90 : window.innerWidth * 0.66), 650) : 600}
+                  height={typeof window !== 'undefined' ? Math.min(Math.round(window.innerWidth < 768 ? window.innerWidth * 0.90 : window.innerWidth * 0.66), 650) : 600}
                   backgroundColor="#000000"
                   showAtmosphere={true}
                   showGraticules={false}
